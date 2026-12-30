@@ -1,0 +1,6 @@
+/.git/
+/.env*
+/config/*.key
+/log/*
+/tmp/*
+/storage/*

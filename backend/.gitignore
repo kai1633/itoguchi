@@ -1,0 +1,9 @@
+/.bundle
+/.env*
+/log/*
+/tmp/*
+/storage/*
+/config/*.key
+# Ignore key files for decrypting credentials and more.
+/config/*.key
+
